@@ -1,0 +1,251 @@
+@import "tailwindcss";
+
+/* ─── Design Tokens via Tailwind v4 @theme ──────────────────────────── */
+
+@theme {
+  /* Colors — Core Neutrals */
+  --color-black: #0A0A0A;
+  --color-white: #FFFFFF;
+  --color-gray-50: #F7F7F7;
+  --color-gray-100: #F0F0F0;
+  --color-gray-200: #E5E5E5;
+  --color-gray-300: #D4D4D4;
+  --color-gray-400: #A3A3A3;
+  --color-gray-500: #737373;
+  --color-gray-600: #525252;
+  --color-gray-700: #404040;
+  --color-gray-800: #2D2D2D;
+  --color-gray-900: #1E1E1E;
+  --color-gray-950: #171717;
+
+  /* Colors — Accent */
+  --color-accent: #5FE26A;
+  --color-accent-hover: #4BCC56;
+  --color-accent-muted: rgba(95, 226, 106, 0.10);
+  --color-accent-text: #1B5E20;
+
+  /* Colors — Semantic Surfaces */
+  --color-surface: #FFFFFF;
+  --color-surface-raised: #F7F7F7;
+  --color-surface-overlay: rgba(10, 10, 10, 0.80);
+  --color-surface-overlay-light: rgba(10, 10, 10, 0.60);
+
+  /* Colors — Semantic Text */
+  --color-text-primary: #0A0A0A;
+  --color-text-secondary: #525252;
+  --color-text-tertiary: #737373;
+  --color-text-inverse: #FFFFFF;
+
+  /* Font Families */
+  --font-serif: var(--font-dm-serif), "DM Serif Display", Georgia, serif;
+  --font-sans: var(--font-dm-sans), "DM Sans", system-ui, sans-serif;
+
+  /* Font Sizes — Display */
+  --text-display-xl: 4.5rem;
+  --text-display-xl--line-height: 1.05;
+  --text-display-xl--letter-spacing: -0.02em;
+  --text-display-xl--font-weight: 400;
+
+  --text-display-lg: 3.5rem;
+  --text-display-lg--line-height: 1.1;
+  --text-display-lg--letter-spacing: -0.015em;
+  --text-display-lg--font-weight: 400;
+
+  --text-display-md: 2.5rem;
+  --text-display-md--line-height: 1.15;
+  --text-display-md--letter-spacing: -0.01em;
+  --text-display-md--font-weight: 400;
+
+  /* Font Sizes — Heading */
+  --text-heading-lg: 2rem;
+  --text-heading-lg--line-height: 1.2;
+  --text-heading-lg--letter-spacing: -0.005em;
+  --text-heading-lg--font-weight: 400;
+
+  --text-heading-md: 1.5rem;
+  --text-heading-md--line-height: 1.3;
+  --text-heading-md--letter-spacing: 0;
+  --text-heading-md--font-weight: 500;
+
+  --text-heading-sm: 1.125rem;
+  --text-heading-sm--line-height: 1.4;
+  --text-heading-sm--letter-spacing: 0.01em;
+  --text-heading-sm--font-weight: 600;
+
+  /* Font Sizes — Body */
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.7;
+  --text-body-lg--letter-spacing: 0;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 1rem;
+  --text-body-md--line-height: 1.7;
+  --text-body-md--letter-spacing: 0;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.875rem;
+  --text-body-sm--line-height: 1.6;
+  --text-body-sm--letter-spacing: 0.005em;
+  --text-body-sm--font-weight: 400;
+
+  /* Font Sizes — Labels */
+  --text-label-lg: 0.875rem;
+  --text-label-lg--line-height: 1;
+  --text-label-lg--letter-spacing: 0.06em;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-md: 0.6875rem;
+  --text-label-md--line-height: 1;
+  --text-label-md--letter-spacing: 0.08em;
+  --text-label-md--font-weight: 700;
+
+  --text-label-sm: 0.625rem;
+  --text-label-sm--line-height: 1;
+  --text-label-sm--letter-spacing: 0.1em;
+  --text-label-sm--font-weight: 600;
+
+  /* Spacing — Custom additions */
+  --spacing-4_5: 1.125rem;
+  --spacing-13: 3.25rem;
+  --spacing-15: 3.75rem;
+  --spacing-18: 4.5rem;
+  --spacing-22: 5.5rem;
+  --spacing-26: 6.5rem;
+  --spacing-30: 7.5rem;
+
+  /* Border Radius */
+  --radius-pill: 9999px;
+  --radius-card: 0px;
+  --radius-button: 9999px;
+  --radius-badge: 9999px;
+  --radius-input: 8px;
+
+  /* Box Shadow */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-lg: 0 12px 32px rgba(0, 0, 0, 0.12);
+  --shadow-overlay: 0 24px 48px rgba(0, 0, 0, 0.2);
+
+  /* Transition Timing */
+  --ease-smooth: cubic-bezier(0.25, 0.1, 0, 1);
+  --ease-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+
+  /* Transition Durations */
+  --duration-fast: 150ms;
+  --duration-base: 250ms;
+  --duration-slow: 400ms;
+  --duration-xl: 600ms;
+
+  /* Aspect Ratios */
+  --aspect-hero: 16 / 9;
+  --aspect-card: 3 / 2;
+  --aspect-portrait: 4 / 5;
+
+  /* Breakpoints */
+  --breakpoint-sm: 640px;
+  --breakpoint-md: 768px;
+  --breakpoint-lg: 1024px;
+  --breakpoint-xl: 1280px;
+  --breakpoint-2xl: 1440px;
+}
+
+/* ─── Base Resets & Global Styles ───────────────────────────────────── */
+
+@layer base {
+  * {
+    border-color: var(--color-gray-200);
+  }
+
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-text-primary);
+    background-color: var(--color-surface);
+  }
+
+  /* Reduced motion */
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+
+  /* Skip to content */
+  .skip-to-content {
+    position: absolute;
+    left: -9999px;
+    z-index: 999;
+    padding: 1rem;
+    background: var(--color-accent);
+    color: var(--color-black);
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+  }
+
+  .skip-to-content:focus {
+    left: 0;
+  }
+
+  /* Hide scrollbar utility */
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* ─── Custom Utility Classes ────────────────────────────────────────── */
+
+@utility container-wide {
+  max-width: 1440px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 768px) {
+    padding-inline: 2.5rem;
+  }
+  @media (width >= 1280px) {
+    padding-inline: 4rem;
+  }
+}
+
+@utility container-default {
+  max-width: 1280px;
+  margin-inline: auto;
+  padding-inline: 1.25rem;
+  @media (width >= 768px) {
+    padding-inline: 2.5rem;
+  }
+  @media (width >= 1280px) {
+    padding-inline: 4rem;
+  }
+}
+
+@utility bg-hero-overlay {
+  background-image: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.85) 0%,
+    rgba(10, 10, 10, 0.3) 50%,
+    transparent 100%
+  );
+}
+
+@utility bg-card-overlay {
+  background-image: linear-gradient(
+    to top,
+    rgba(10, 10, 10, 0.7) 0%,
+    transparent 60%
+  );
+}
